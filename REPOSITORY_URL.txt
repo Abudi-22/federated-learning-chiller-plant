@@ -1,0 +1,2 @@
+Replace USERNAME in the following URL after publishing the repository:
+https://github.com/USERNAME/federated-learning-chiller-plant

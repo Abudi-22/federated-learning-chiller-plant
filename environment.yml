@@ -1,0 +1,15 @@
+name: federated-learning-chiller-plant
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - pandas>=2.1
+  - matplotlib>=3.8
+  - tqdm>=4.66
+  - scikit-learn>=1.4
+  - scipy>=1.11
+  - requests>=2.31
+  - jupyter
+  - pytorch>=2.2

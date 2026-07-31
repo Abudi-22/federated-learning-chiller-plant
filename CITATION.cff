@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "Federated Learning for Chiller-Plant Predictive Maintenance: Code, Data Documentation and Reproducibility Materials"
+type: software
+authors:
+  - family-names: "Ali"
+version: 1.0.0
+date-released: 2026-07-31
+repository-code: "https://github.com/USERNAME/federated-learning-chiller-plant"
+abstract: "Reproducibility materials for a simulation-based comparison of FedAvg, FedProx and SCAFFOLD using the public LBNL simulated chiller-plant dataset as a district cooling proxy. No Empower operational data are included."
+keywords:
+  - federated learning
+  - predictive maintenance
+  - district cooling
+  - chiller plant
+  - fault detection
+license: "NOASSERTION"

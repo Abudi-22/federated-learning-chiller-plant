@@ -1,0 +1,16 @@
+item,value,interpretation
+raw_data_source,Public LBNL simulated chiller-plant FDD dataset,Proxy dataset; no Empower operational data used
+analytical_rows,800000,RAM-safe sample used in final experiments
+features,61,Sensor thermal energy differential and past rolling features
+multiclass_labels,9,Faulted and fault-free operating categories
+simulated_clients,5,Each client represents a hypothetical plant or operational site
+heterogeneity_scenarios,"Low; Medium; High",Controlled label quantity and feature skew
+repeated_seeds,"13; 37; 73; 101; 2025",Matched runs per algorithm and scenario
+communication_rounds,25,Fixed final-run budget
+local_epochs,1,Restricts local client drift
+client_fraction,1.0,Full client participation
+fedprox_mu_grid,"0.0; 0.001; 0.01; 0.1; 0.5",Validation-only algorithm-specific search
+selected_fedprox_mu,0.0,Final FedProx configuration is mathematically equivalent to FedAvg
+scaffold_tuning_grid,None,No comparable algorithm-specific tuning grid was conducted
+comparison_claim,Best implemented fixed-budget configuration,Not a universal ranking of federated-learning algorithms
+deployment_status,Not deployment-ready,Moderate aggregate results and weak operationally important classes require further work

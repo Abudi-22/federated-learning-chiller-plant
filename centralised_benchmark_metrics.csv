@@ -1,0 +1,8 @@
+metric,value
+validation_accuracy,0.8420
+validation_macro_f1,0.7547
+test_accuracy,0.7341
+test_macro_precision,0.7134
+test_macro_recall,0.6098
+test_macro_f1,0.5719
+model_size_mb_fp32,0.0640
